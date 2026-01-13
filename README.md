@@ -46,3 +46,4 @@ fastapi_sqlite_app/
 curl -X POST http://127.0.0.1:8000/items -H "Content-Type: application/json" -d "{"name":"Mouse","price":299.99,"description":"Gamer"}"
 curl http://127.0.0.1:8000/items
 ```
+# Jason-
